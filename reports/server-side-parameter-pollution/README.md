@@ -69,7 +69,7 @@ Two important pieces of information were identified:
 
 **Evidence: Password reset logic identified in client-side JavaScript.**
 
-![Password reset JavaScript analysis](images/forgot-password-js.png)
+![Password reset JavaScript analysis](images/forgot-password-js.jpeg)
 
 This discovery provided additional context about the relationship between the frontend password reset functionality and the internal API.
 
